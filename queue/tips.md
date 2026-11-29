@@ -19,12 +19,12 @@ Channel: International Tips. Format: 15 s tip + 2 s like/subscribe outro (17 s, 
 - Tip15 | 2026-11-26 | Zoom in on a web page: Ctrl + Plus (Mac Cmd + Plus), reset Ctrl+0 | pTRg_UR3o0c
 - Tip16 | 2026-11-27 | Private window: Ctrl+Shift+N, Firefox Ctrl+Shift+P (Mac Cmd+Shift+N) | U9kxTQ0FgN0
 - Tip17 | 2026-11-28 | Bookmark a page: Ctrl+D (Mac Cmd+D) | MDGHJ-NTyHA
+- Tip18 | 2026-11-29 | Rename a file: F2 (Mac Return) | PvHOb8GOQfg
 
 ## IDEA POOL (move to USED when done)
 - Close current tab: Ctrl+W (Mac Cmd+W)
 - Select word by word: Ctrl+Shift+Left/Right (Mac Option+Shift+Left/Right)
 - See all open windows: Win+Tab (Mac Ctrl+Up / Mission Control)
-- Reveal file in folder / rename a file: F2 (Mac Enter)
 - Reload a page: Ctrl+R or F5 (Mac Cmd+R)
 - Select everything: Ctrl+A (Mac Cmd+A)
 - Open Settings: Win+I (Mac Cmd+Space, type Settings)
