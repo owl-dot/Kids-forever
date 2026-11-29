@@ -64,3 +64,8 @@
 ## 2026-11-28
 - Yeni somut bir şey yok (Shorts originality haberi 2 Eki, zaten kayıtlı; kalanı SEO blogları). Arama sonucunda görülen, İNCELENEMEDİ (sayfa okunamadı; lisans/tarih doğrulanmadı): mromidev/claude-animated-shorts (three.js + Remotion, 55-70 sn hikâye çizgi filmi odaklı; 15 sn tech tip için kazancı belirsiz). IDEA POOL yeterli, ekleme yapılmadı.
 - Kanal sayıları (28 Kas): 17 herkese açık Short, toplam 21 izlenme, 1 beğeni, 1 abone; anlamlı değişim yok.
+
+## 2026-11-29
+- YouTube Studio (13 Kas duyurusu): masaüstünde Analytics → "Insights"; Trends yerine "Research" sekmesi: konu araması + Shorts filtresi, kanal ortalamasını aşan "outlier" videoları sıralar → tech-tip konu seçimi için kullanılabilir. Yalnız masaüstü; YPP şartı belirtilmemiş; Türkiye/dil erişimi ve küçük kanalda görünürlüğü DOĞRULANMADI (ikincil kaynaklar). https://ppc.land/youtube-studios-numbers-learn-to-talk-as-analytics-becomes-insights/ — https://www.relevantaudience.com/youtube/youtube-studio-insights-research-ask-studio-mobile/
+- Küçük güncelleme: Shorts kapağı artık Studio mobil uygulamasından da yüklenebiliyor (27 Kas; 26 Kas notuna ek). https://ppc.land/youtube-lets-creators-add-shorts-thumbnails-from-their-phones/
+- Kanal sayıları (29 Kas): 18 herkese açık Short, toplam 22 izlenme, 1 beğeni, 1 abone; anlamlı değişim yok.
