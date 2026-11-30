@@ -20,6 +20,7 @@ Channel: International Tips. Format: 15 s tip + 2 s like/subscribe outro (17 s, 
 - Tip16 | 2026-11-27 | Private window: Ctrl+Shift+N, Firefox Ctrl+Shift+P (Mac Cmd+Shift+N) | U9kxTQ0FgN0
 - Tip17 | 2026-11-28 | Bookmark a page: Ctrl+D (Mac Cmd+D) | MDGHJ-NTyHA
 - Tip18 | 2026-11-29 | Rename a file: F2 (Mac Return) | PvHOb8GOQfg
+- Tip19 | 2026-11-30 | Jump to top of page: Ctrl+Home, bottom Ctrl+End (Mac Cmd+Up / Cmd+Down) | rf1Ec0HVF0M
 
 ## IDEA POOL (move to USED when done)
 - Close current tab: Ctrl+W (Mac Cmd+W)
@@ -28,7 +29,6 @@ Channel: International Tips. Format: 15 s tip + 2 s like/subscribe outro (17 s, 
 - Reload a page: Ctrl+R or F5 (Mac Cmd+R)
 - Select everything: Ctrl+A (Mac Cmd+A)
 - Open Settings: Win+I (Mac Cmd+Space, type Settings)
-- Jump to top/bottom of page or document: Ctrl+Home / Ctrl+End (Mac Cmd+Up / Cmd+Down)
 - Browser back/forward: Alt+Left / Alt+Right (Mac Cmd+[ / Cmd+])
 - Jump to tab number: Ctrl+1..8 (Mac Cmd+1..8)
 - New folder: Ctrl+Shift+N in File Explorer (Mac Cmd+Shift+N in Finder)
