@@ -69,3 +69,7 @@
 - YouTube Studio (13 Kas duyurusu): masaüstünde Analytics → "Insights"; Trends yerine "Research" sekmesi: konu araması + Shorts filtresi, kanal ortalamasını aşan "outlier" videoları sıralar → tech-tip konu seçimi için kullanılabilir. Yalnız masaüstü; YPP şartı belirtilmemiş; Türkiye/dil erişimi ve küçük kanalda görünürlüğü DOĞRULANMADI (ikincil kaynaklar). https://ppc.land/youtube-studios-numbers-learn-to-talk-as-analytics-becomes-insights/ — https://www.relevantaudience.com/youtube/youtube-studio-insights-research-ask-studio-mobile/
 - Küçük güncelleme: Shorts kapağı artık Studio mobil uygulamasından da yüklenebiliyor (27 Kas; 26 Kas notuna ek). https://ppc.land/youtube-lets-creators-add-shorts-thumbnails-from-their-phones/
 - Kanal sayıları (29 Kas): 18 herkese açık Short, toplam 22 izlenme, 1 beğeni, 1 abone; anlamlı değişim yok.
+
+## 2026-11-30
+- Yeni somut bir şey yok. İzlemede: Shorts video A/B testi (2-3 kurgu, elde tutmaya göre; ppc.land 16 Kas) duyuruldu ama çıkış tarihi yok. Yeni GitHub video skill'leri (ör. fahniazz/claude-shorts-skills: hikâye çizgi filmi odaklı, lisans belirsiz) arama açıklamasına göre bize kazanç sağlamıyor; kod/README incelenmedi. IDEA POOL yeterli, ekleme yok.
+- Kanal sayıları (30 Kas): 19 herkese açık Short, toplam 25 izlenme, 1 beğeni, 1 abone; anlamlı değişim yok.
