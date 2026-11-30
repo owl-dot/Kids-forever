@@ -1,0 +1,20 @@
+{
+ "name": "verify_tip19",
+ "ok": true,
+ "verify": {
+  "privacy": "public",
+  "upload": "processed",
+  "madeForKids": false,
+  "processing": "succeeded",
+  "thumb_keys": [
+   "default",
+   "medium",
+   "high",
+   "standard",
+   "maxres"
+  ],
+  "thumb_default": "https://i.ytimg.com/vi/rf1Ec0HVF0M/default.jpg",
+  "thumb_max": "https://i.ytimg.com/vi/rf1Ec0HVF0M/maxresdefault.jpg",
+  "title": "Stop scrolling! Jump to the top instantly ⬆️ #Shorts"
+ }
+}
