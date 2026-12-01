@@ -1,0 +1,19 @@
+{
+ "name": "tip20_en",
+ "video_id": "hQsv8wBjx6Q",
+ "verify": {
+  "privacy": "public",
+  "upload": "uploaded",
+  "madeForKids": null,
+  "processing": "processing",
+  "thumb_keys": [
+   "default",
+   "medium",
+   "high"
+  ],
+  "thumb_default": "https://i.ytimg.com/vi/hQsv8wBjx6Q/default.jpg",
+  "thumb_max": null,
+  "title": "Stop right-clicking! New folder in 1 second 📁 #Shorts"
+ },
+ "ok": true
+}
