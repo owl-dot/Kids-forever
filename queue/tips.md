@@ -21,6 +21,7 @@ Channel: International Tips. Format: 15 s tip + 2 s like/subscribe outro (17 s, 
 - Tip17 | 2026-11-28 | Bookmark a page: Ctrl+D (Mac Cmd+D) | MDGHJ-NTyHA
 - Tip18 | 2026-11-29 | Rename a file: F2 (Mac Return) | PvHOb8GOQfg
 - Tip19 | 2026-11-30 | Jump to top of page: Ctrl+Home, bottom Ctrl+End (Mac Cmd+Up / Cmd+Down) | rf1Ec0HVF0M
+- Tip20 | 2026-12-01 | New folder: Ctrl+Shift+N (Mac Cmd+Shift+N) | hQsv8wBjx6Q
 
 ## IDEA POOL (move to USED when done)
 - Close current tab: Ctrl+W (Mac Cmd+W)
@@ -31,4 +32,3 @@ Channel: International Tips. Format: 15 s tip + 2 s like/subscribe outro (17 s, 
 - Open Settings: Win+I (Mac Cmd+Space, type Settings)
 - Browser back/forward: Alt+Left / Alt+Right (Mac Cmd+[ / Cmd+])
 - Jump to tab number: Ctrl+1..8 (Mac Cmd+1..8)
-- New folder: Ctrl+Shift+N in File Explorer (Mac Cmd+Shift+N in Finder)
