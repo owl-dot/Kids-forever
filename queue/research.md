@@ -73,3 +73,7 @@
 ## 2026-11-30
 - Yeni somut bir şey yok. İzlemede: Shorts video A/B testi (2-3 kurgu, elde tutmaya göre; ppc.land 16 Kas) duyuruldu ama çıkış tarihi yok. Yeni GitHub video skill'leri (ör. fahniazz/claude-shorts-skills: hikâye çizgi filmi odaklı, lisans belirsiz) arama açıklamasına göre bize kazanç sağlamıyor; kod/README incelenmedi. IDEA POOL yeterli, ekleme yok.
 - Kanal sayıları (30 Kas): 19 herkese açık Short, toplam 25 izlenme, 1 beğeni, 1 abone; anlamlı değişim yok.
+
+## 2026-12-01
+- Yeni somut bir şey yok (yeni küçük GitHub Shorts/animasyon skill'leri yalnız arama açıklamasından tarandı, incelenmedi; kazancı kanıtsız. Monetizasyon/originality haberleri zaten bilinen çizgide). IDEA POOL yeterli, ekleme yok.
+- Kanal sayıları (1 Ara): 20 herkese açık Short, toplam 25 izlenme (kanal sayacı; dünle aynı), 1 beğeni, 1 abone; anlamlı değişim yok.
