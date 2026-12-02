@@ -77,3 +77,7 @@
 ## 2026-12-01
 - Yeni somut bir şey yok (yeni küçük GitHub Shorts/animasyon skill'leri yalnız arama açıklamasından tarandı, incelenmedi; kazancı kanıtsız. Monetizasyon/originality haberleri zaten bilinen çizgide). IDEA POOL yeterli, ekleme yok.
 - Kanal sayıları (1 Ara): 20 herkese açık Short, toplam 25 izlenme (kanal sayacı; dünle aynı), 1 beğeni, 1 abone; anlamlı değişim yok.
+
+## 2026-12-02
+- Yeni somut bir şey yok (aramalar SEO blogları/tanıdık freshness-originality haberleri ve Remotion/Claude video skill listeleri). IDEA POOL yeterli, ekleme yok.
+- Kanal sayıları (2 Ara): 21 herkese açık Short, toplam 29 izlenme, 1 abone; anlamlı değişim yok.
