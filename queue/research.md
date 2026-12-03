@@ -81,3 +81,7 @@
 ## 2026-12-02
 - Yeni somut bir şey yok (aramalar SEO blogları/tanıdık freshness-originality haberleri ve Remotion/Claude video skill listeleri). IDEA POOL yeterli, ekleme yok.
 - Kanal sayıları (2 Ara): 21 herkese açık Short, toplam 29 izlenme, 1 abone; anlamlı değişim yok.
+
+## 2026-12-03
+- Yeni somut bir şey yok (aramalar bilinen kapak/originality haberleri, SEO blogları ve daha önce görülen three.js/Remotion hikâye-Short skill'leri; Gemini ile Shorts düzenleme 2027 başı, eski duyuru). IDEA POOL yeterli, ekleme yok.
+- Kanal sayıları (3 Ara): 22 herkese açık Short, toplam 31 izlenme, 1 beğeni, 1 abone; anlamlı değişim yok.
