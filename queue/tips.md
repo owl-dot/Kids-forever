@@ -24,10 +24,10 @@ Channel: International Tips. Format: 15 s tip + 2 s like/subscribe outro (17 s, 
 - Tip20 | 2026-12-01 | New folder: Ctrl+Shift+N (Mac Cmd+Shift+N) | hQsv8wBjx6Q
 - Tip21 | 2026-12-02 | Close current tab: Ctrl+W (Mac Cmd+W) | WRCdn_yZ498
 - Tip22 | 2026-12-03 | See all open windows: Win+Tab (Mac Ctrl+Up) | OCxTNvWBY3Q
+- Tip23 | 2026-12-04 | Reload a page: Ctrl+R or F5 (Mac Cmd+R) | ylcGnPllIJI
 
 ## IDEA POOL (move to USED when done)
 - Select word by word: Ctrl+Shift+Left/Right (Mac Option+Shift+Left/Right)
-- Reload a page: Ctrl+R or F5 (Mac Cmd+R)
 - Select everything: Ctrl+A (Mac Cmd+A)
 - Open Settings: Win+I (Mac Cmd+Space, type Settings)
 - Browser back/forward: Alt+Left / Alt+Right (Mac Cmd+[ / Cmd+])
