@@ -26,11 +26,16 @@ Channel: International Tips. Format: 15 s tip + 2 s like/subscribe outro (17 s, 
 - Tip22 | 2026-12-03 | See all open windows: Win+Tab (Mac Ctrl+Up) | OCxTNvWBY3Q
 - Tip23 | 2026-12-04 | Reload a page: Ctrl+R or F5 (Mac Cmd+R) | ylcGnPllIJI
 - Tip24 | 2026-12-05 | Go back a page: Alt+Left, forward Alt+Right (Mac Cmd+[ / Cmd+]) | Jn_rubN0Iss
+- Tip25 | 2026-12-06 | Select everything: Ctrl+A (Mac Cmd+A) | dJ9TURYiX9k
 
 ## IDEA POOL (move to USED when done)
 - Select word by word: Ctrl+Shift+Left/Right (Mac Option+Shift+Left/Right)
-- Select everything: Ctrl+A (Mac Cmd+A)
 - Open Settings: Win+I (Mac Cmd+Space, type Settings)
 - Jump to tab number: Ctrl+1..8 (Mac Cmd+1..8)
 - Save your work: Ctrl+S (Mac Cmd+S)
 - Print a page: Ctrl+P (Mac Cmd+P)
+- Copy / cut / paste: Ctrl+C / Ctrl+X / Ctrl+V (Mac Cmd+C / X / V)
+- Open a new tab: Ctrl+T (Mac Cmd+T)
+- Switch to next tab: Ctrl+Tab (Mac Ctrl+Tab)
+- Redo: Ctrl+Y (Mac Cmd+Shift+Z)
+- Make text bold: Ctrl+B (Mac Cmd+B)
