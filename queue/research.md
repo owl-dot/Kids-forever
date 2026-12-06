@@ -93,3 +93,7 @@
 ## 2026-12-05
 - Yeni somut bir şey yok (aramalarda bilinen kapak/originality/A-B test haberleri ve daha önce görülen hikâye çizgi filmi Short skill'leri). IDEA POOL yeterli, ekleme yok.
 - Kanal sayıları (5 Ara): 24 herkese açık Short, toplam 33 izlenme, 1 beğeni, 1 abone; anlamlı değişim yok.
+
+## 2026-12-06
+- Yeni somut bir şey yok (aramalar bilinen freshness/originality haberleri ve tanıdık Remotion/three.js skill listeleri). IDEA POOL'da 10 konu var, ekleme yok.
+- Kanal sayıları (6 Ara): 25 herkese açık Short, toplam 37 izlenme, 1 abone; anlamlı değişim yok.
