@@ -1,0 +1,20 @@
+{
+ "name": "verify_tip26",
+ "ok": true,
+ "verify": {
+  "privacy": "public",
+  "upload": "processed",
+  "madeForKids": false,
+  "processing": "succeeded",
+  "thumb_keys": [
+   "default",
+   "medium",
+   "high",
+   "standard",
+   "maxres"
+  ],
+  "thumb_default": "https://i.ytimg.com/vi/Kfqzux_XtQw/default.jpg",
+  "thumb_max": "https://i.ytimg.com/vi/Kfqzux_XtQw/maxresdefault.jpg",
+  "title": "Stop clicking the tiny + button! ⚡ Do this instead #Shorts"
+ }
+}
