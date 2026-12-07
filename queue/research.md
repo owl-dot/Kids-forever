@@ -97,3 +97,7 @@
 ## 2026-12-06
 - Yeni somut bir şey yok (aramalar bilinen freshness/originality haberleri ve tanıdık Remotion/three.js skill listeleri). IDEA POOL'da 10 konu var, ekleme yok.
 - Kanal sayıları (6 Ara): 25 herkese açık Short, toplam 37 izlenme, 1 abone; anlamlı değişim yok.
+
+## 2026-12-07
+- Yeni somut bir şey yok (aramalar bilinen freshness/originality haberleri, tanıdık Remotion/three.js/Claude video toolkit listeleri). IDEA POOL'da 14 konu var, ekleme yok.
+- Kanal sayıları (7 Ara): 26 herkese açık Short, toplam 39 izlenme, 1 abone; anlamlı değişim yok.
