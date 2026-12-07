@@ -27,6 +27,7 @@ Channel: International Tips. Format: 15 s tip + 2 s like/subscribe outro (17 s, 
 - Tip23 | 2026-12-04 | Reload a page: Ctrl+R or F5 (Mac Cmd+R) | ylcGnPllIJI
 - Tip24 | 2026-12-05 | Go back a page: Alt+Left, forward Alt+Right (Mac Cmd+[ / Cmd+]) | Jn_rubN0Iss
 - Tip25 | 2026-12-06 | Select everything: Ctrl+A (Mac Cmd+A) | dJ9TURYiX9k
+- Tip26 | 2026-12-07 | Open a new tab: Ctrl+T (Mac Cmd+T) | Kfqzux_XtQw
 
 ## IDEA POOL (move to USED when done)
 - Select word by word: Ctrl+Shift+Left/Right (Mac Option+Shift+Left/Right)
@@ -35,7 +36,11 @@ Channel: International Tips. Format: 15 s tip + 2 s like/subscribe outro (17 s, 
 - Save your work: Ctrl+S (Mac Cmd+S)
 - Print a page: Ctrl+P (Mac Cmd+P)
 - Copy / cut / paste: Ctrl+C / Ctrl+X / Ctrl+V (Mac Cmd+C / X / V)
-- Open a new tab: Ctrl+T (Mac Cmd+T)
 - Switch to next tab: Ctrl+Tab (Mac Ctrl+Tab)
 - Redo: Ctrl+Y (Mac Cmd+Shift+Z)
 - Make text bold: Ctrl+B (Mac Cmd+B)
+- Zoom a page back to 100%: Ctrl+0 (Mac Cmd+0)
+- Take a full-screen screenshot: PrtScn (Mac Cmd+Shift+3)
+- Move cursor word by word: Ctrl+Left/Right (Mac Option+Left/Right)
+- Switch to previous tab: Ctrl+Shift+Tab (Mac Ctrl+Shift+Tab)
+- Open File Explorer: Win+E (Mac Cmd+Option+Space for Finder search)
