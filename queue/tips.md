@@ -43,4 +43,4 @@ Channel: International Tips. Format: 15 s tip + 2 s like/subscribe outro (17 s, 
 - Take a full-screen screenshot: PrtScn (Mac Cmd+Shift+3)
 - Move cursor word by word: Ctrl+Left/Right (Mac Option+Left/Right)
 - Switch to previous tab: Ctrl+Shift+Tab (Mac Ctrl+Shift+Tab)
-- Open File Explorer: Win+E (Mac Cmd+Option+Space for Finder search)
+- Open File Explorer: Win+E (Mac equivalent: verify before use)
