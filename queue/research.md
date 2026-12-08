@@ -101,3 +101,7 @@
 ## 2026-12-07
 - Yeni somut bir şey yok (aramalar bilinen freshness/originality haberleri, tanıdık Remotion/three.js/Claude video toolkit listeleri). IDEA POOL'da 14 konu var, ekleme yok.
 - Kanal sayıları (7 Ara): 26 herkese açık Short, toplam 39 izlenme, 1 abone; anlamlı değişim yok.
+
+## 2026-12-08
+- Yeni somut bir şey yok. Elenen: Hype 99 ülkeye açıldı (4 Ara) ama 500+ abone YPP kanalı ve yalnız uzun video, Shorts hariç (https://ppc.land/youtube-fans-in-60-more-countries-can-push-small-creators-up-its-charts/). AI müzik gelir kısıtı haberi (7 Ara) sayfadan okunamadı, doğrulanmadı. Shorts A/B testi için hâlâ çıkış tarihi okunmadı. IDEA POOL yeterli, ekleme yok.
+- Kanal sayıları (8 Ara): 27 herkese açık Short, kanal sayacı 42 izlenme, 1 abone; anlamlı değişim yok.
