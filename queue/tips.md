@@ -28,11 +28,11 @@ Channel: International Tips. Format: 15 s tip + 2 s like/subscribe outro (17 s, 
 - Tip24 | 2026-12-05 | Go back a page: Alt+Left, forward Alt+Right (Mac Cmd+[ / Cmd+]) | Jn_rubN0Iss
 - Tip25 | 2026-12-06 | Select everything: Ctrl+A (Mac Cmd+A) | dJ9TURYiX9k
 - Tip26 | 2026-12-07 | Open a new tab: Ctrl+T (Mac Cmd+T) | Kfqzux_XtQw
+- Tip27 | 2026-12-08 | Jump to tab number: Ctrl+1..8, last tab Ctrl+9 (Mac Cmd+1..8 / Cmd+9) | ypkpD6i4k9g
 
 ## IDEA POOL (move to USED when done)
 - Select word by word: Ctrl+Shift+Left/Right (Mac Option+Shift+Left/Right)
 - Open Settings: Win+I (Mac Cmd+Space, type Settings)
-- Jump to tab number: Ctrl+1..8 (Mac Cmd+1..8)
 - Save your work: Ctrl+S (Mac Cmd+S)
 - Print a page: Ctrl+P (Mac Cmd+P)
 - Copy / cut / paste: Ctrl+C / Ctrl+X / Ctrl+V (Mac Cmd+C / X / V)
