@@ -30,6 +30,7 @@ Channel: International Tips. Format: 15 s tip + 2 s like/subscribe outro (17 s, 
 - Tip26 | 2026-12-07 | Open a new tab: Ctrl+T (Mac Cmd+T) | Kfqzux_XtQw
 - Tip27 | 2026-12-08 | Jump to tab number: Ctrl+1..8, last tab Ctrl+9 (Mac Cmd+1..8 / Cmd+9) | ypkpD6i4k9g
 - Tip28 | 2026-12-09 | Save your work: Ctrl+S (Mac Cmd+S) | u71mjWebBgI
+- Tip29 | 2026-12-10 | Redo: Ctrl+Y (Mac Cmd+Shift+Z) | mYDiRm7K5wM
 
 ## IDEA POOL (move to USED when done)
 - Select word by word: Ctrl+Shift+Left/Right (Mac Option+Shift+Left/Right)
@@ -37,7 +38,6 @@ Channel: International Tips. Format: 15 s tip + 2 s like/subscribe outro (17 s, 
 - Print a page: Ctrl+P (Mac Cmd+P)
 - Copy / cut / paste: Ctrl+C / Ctrl+X / Ctrl+V (Mac Cmd+C / X / V)
 - Switch to next tab: Ctrl+Tab (Mac Ctrl+Tab)
-- Redo: Ctrl+Y (Mac Cmd+Shift+Z)
 - Make text bold: Ctrl+B (Mac Cmd+B)
 - Zoom a page back to 100%: Ctrl+0 (Mac Cmd+0)
 - Take a full-screen screenshot: PrtScn (Mac Cmd+Shift+3)
