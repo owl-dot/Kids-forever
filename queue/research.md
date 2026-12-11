@@ -113,3 +113,7 @@
 ## 2026-12-10
 - Yeni somut bir şey yok (aramalar bilinen freshness/originality haberleri, SEO blogları ve tanıdık Remotion/three.js skill listeleri). IDEA POOL yeterli, ekleme yok.
 - Kanal sayıları (10 Ara): 28 herkese açık Short, kanal sayacı 53 izlenme, 1 abone; anlamlı değişim yok.
+
+## 2026-12-11
+- Yeni somut bir şey yok (aramalar bilinen freshness/originality haberleri, SEO blogları, tanıdık Remotion/three.js skill listeleri). IDEA POOL yeterli, ekleme yok.
+- Kanal sayıları (11 Ara): stats isteği push edildi, ~11 dk beklenmesine rağmen inbox-upload/stats_2026-12-11.json gelmedi; sayı yok.
