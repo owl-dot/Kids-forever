@@ -31,11 +31,11 @@ Channel: International Tips. Format: 15 s tip + 2 s like/subscribe outro (17 s, 
 - Tip27 | 2026-12-08 | Jump to tab number: Ctrl+1..8, last tab Ctrl+9 (Mac Cmd+1..8 / Cmd+9) | ypkpD6i4k9g
 - Tip28 | 2026-12-09 | Save your work: Ctrl+S (Mac Cmd+S) | u71mjWebBgI
 - Tip29 | 2026-12-10 | Redo: Ctrl+Y (Mac Cmd+Shift+Z) | mYDiRm7K5wM
+- Tip30 | 2026-12-11 | Print a page / save as PDF: Ctrl+P (Mac Cmd+P) | Dzh62flDTtM
 
 ## IDEA POOL (move to USED when done)
 - Select word by word: Ctrl+Shift+Left/Right (Mac Option+Shift+Left/Right)
 - Open Settings: Win+I (Mac Cmd+Space, type Settings)
-- Print a page: Ctrl+P (Mac Cmd+P)
 - Copy / cut / paste: Ctrl+C / Ctrl+X / Ctrl+V (Mac Cmd+C / X / V)
 - Switch to next tab: Ctrl+Tab (Mac Ctrl+Tab)
 - Make text bold: Ctrl+B (Mac Cmd+B)
