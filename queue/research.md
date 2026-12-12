@@ -117,3 +117,8 @@
 ## 2026-12-11
 - Yeni somut bir şey yok (aramalar bilinen freshness/originality haberleri, SEO blogları, tanıdık Remotion/three.js skill listeleri). IDEA POOL yeterli, ekleme yok.
 - Kanal sayıları (11 Ara): stats isteği push edildi, ~11 dk beklenmesine rağmen inbox-upload/stats_2026-12-11.json gelmedi; sayı yok.
+
+## 2026-12-12
+- ÇİFT YÜKLEME: Tip30 (11 Ara) iki kez herkese açık yüklendi: Dzh62flDTtM (tips.md'de kayıtlı) ve CaYBDuPlrvk (fazlalık). Neden: uploads/tip30_en.json push edildikten sonra düzeltilip tekrar push edildi (fd9cd7d); upload.yml değişen her uploads/*.json için yeniden yüklüyor; ikinci koşunun sonucu rebase çakışmasıyla kayboldu (run 48726389879). Öneri: CaYBDuPlrvk'yi Studio'dan gizle; yüklenmiş istek dosyasını düzenleyip tekrar push etme (kalıcı çözüm: upload.yml'de git diff'e --diff-filter=A). Hiçbir video/workflow değiştirilmedi. https://youtube.com/shorts/CaYBDuPlrvk
+- Araştırmada başka yeni somut bir şey yok. IDEA POOL yeterli.
+- Kanal (12 Ara): 32 herkese açık Short, kanal sayacı 56 izlenme, 1 abone; anlamlı değişim yok.
