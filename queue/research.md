@@ -122,3 +122,7 @@
 - ÇİFT YÜKLEME: Tip30 (11 Ara) iki kez herkese açık yüklendi: Dzh62flDTtM (tips.md'de kayıtlı) ve CaYBDuPlrvk (fazlalık). Neden: uploads/tip30_en.json push edildikten sonra düzeltilip tekrar push edildi (fd9cd7d); upload.yml değişen her uploads/*.json için yeniden yüklüyor; ikinci koşunun sonucu rebase çakışmasıyla kayboldu (run 48726389879). Öneri: CaYBDuPlrvk'yi Studio'dan gizle; yüklenmiş istek dosyasını düzenleyip tekrar push etme (kalıcı çözüm: upload.yml'de git diff'e --diff-filter=A). Hiçbir video/workflow değiştirilmedi. https://youtube.com/shorts/CaYBDuPlrvk
 - Araştırmada başka yeni somut bir şey yok. IDEA POOL yeterli.
 - Kanal (12 Ara): 32 herkese açık Short, kanal sayacı 56 izlenme, 1 abone; anlamlı değişim yok.
+
+## 2026-12-13
+- Yeni somut bir şey yok. Elenen: kaomei/explainer-video (MIT, Three.js şablonları, 9:16; kanal adlı stillerde taklit riski, kod incelenmedi, bize kazancı kanıtsız) https://github.com/kaomei/explainer-video. AI müzik abonelik payı haberi Shorts/tech-tip için ilgisiz. "2 Ara'dan beri Shorts akışı izlenme vermiyor" topluluk başlığı: sayfa içeriği okunamadı, DOĞRULANMADI. IDEA POOL yeterli, ekleme yok.
+- Kanal (13 Ara): 32 herkese açık Short, kanal sayacı 57 izlenme, 1 abone; anlamlı değişim yok (7-13 Ara videoları çoğunlukla 0, sayılar küçük, sonuç çıkarılamaz; izlemeye değer).
