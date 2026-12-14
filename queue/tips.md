@@ -34,13 +34,12 @@ Channel: International Tips. Format: 15 s tip + 2 s like/subscribe outro (17 s, 
 - Tip30 | 2026-12-11 | Print a page / save as PDF: Ctrl+P (Mac Cmd+P) | Dzh62flDTtM
 - Tip31 | 2026-12-12 | Select word by word: Ctrl+Shift+Left/Right (Mac Option+Shift+Left/Right) | uIjbG27f1yc
 - Tip32 | 2026-12-13 | Open Settings: Win+I (Mac Cmd+Space, type Settings) | o41BOqr86Pg
+- Tip33 | 2026-12-14 | Switch to next tab: Ctrl+Tab, back Ctrl+Shift+Tab (Mac Control+Tab) | HIGgzHjMA0M
 
 ## IDEA POOL (move to USED when done)
 - Copy / cut / paste: Ctrl+C / Ctrl+X / Ctrl+V (Mac Cmd+C / X / V)
-- Switch to next tab: Ctrl+Tab (Mac Ctrl+Tab)
 - Make text bold: Ctrl+B (Mac Cmd+B)
 - Zoom a page back to 100%: Ctrl+0 (Mac Cmd+0)
 - Take a full-screen screenshot: PrtScn (Mac Cmd+Shift+3)
 - Move cursor word by word: Ctrl+Left/Right (Mac Option+Left/Right)
-- Switch to previous tab: Ctrl+Shift+Tab (Mac Ctrl+Shift+Tab)
 - Open File Explorer: Win+E (Mac equivalent: verify before use)
