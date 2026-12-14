@@ -43,3 +43,6 @@ Channel: International Tips. Format: 15 s tip + 2 s like/subscribe outro (17 s, 
 - Take a full-screen screenshot: PrtScn (Mac Cmd+Shift+3)
 - Move cursor word by word: Ctrl+Left/Right (Mac Option+Left/Right)
 - Open File Explorer: Win+E (Mac equivalent: verify before use)
+- Open a new window: Ctrl+N (Mac Cmd+N)
+- Open browser downloads (Chrome): Ctrl+J (Mac Cmd+Shift+J)
+- Move the cursor with the space bar: iPhone touch and hold Space, then slide

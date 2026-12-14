@@ -126,3 +126,7 @@
 ## 2026-12-13
 - Yeni somut bir şey yok. Elenen: kaomei/explainer-video (MIT, Three.js şablonları, 9:16; kanal adlı stillerde taklit riski, kod incelenmedi, bize kazancı kanıtsız) https://github.com/kaomei/explainer-video. AI müzik abonelik payı haberi Shorts/tech-tip için ilgisiz. "2 Ara'dan beri Shorts akışı izlenme vermiyor" topluluk başlığı: sayfa içeriği okunamadı, DOĞRULANMADI. IDEA POOL yeterli, ekleme yok.
 - Kanal (13 Ara): 32 herkese açık Short, kanal sayacı 57 izlenme, 1 abone; anlamlı değişim yok (7-13 Ara videoları çoğunlukla 0, sayılar küçük, sonuç çıkarılamaz; izlemeye değer).
+
+## 2026-12-14
+- Yeni somut bir şey yok. Elenen: dinamik kapaklar (10 Ara, Tubefilter; uzun video bağlamında, Shorts'ta geçerliliği belirtilmemiş), podcast'ten Shorts aracı (bize ilgisiz), GitHub Remotion/three.js skill listeleri (tanıdık). IDEA POOL'a 3 konu eklendi (Ctrl+N ve Ctrl+J Chrome Yardım'dan; space bar imleci Apple Destek'ten).
+- Kanal (14 Ara): 34 video (sayaç), 59 izlenme, 1 abone; anlamlı değişim yok.
