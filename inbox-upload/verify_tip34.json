@@ -1,0 +1,20 @@
+{
+ "name": "verify_tip34",
+ "ok": true,
+ "verify": {
+  "privacy": "public",
+  "upload": "processed",
+  "madeForKids": false,
+  "processing": "succeeded",
+  "thumb_keys": [
+   "default",
+   "medium",
+   "high",
+   "standard",
+   "maxres"
+  ],
+  "thumb_default": "https://i.ytimg.com/vi/_rprfM3Kwj0/default.jpg",
+  "thumb_max": "https://i.ytimg.com/vi/_rprfM3Kwj0/maxresdefault.jpg",
+  "title": "Typing the same text twice? Stop! ✂️ #Shorts"
+ }
+}
