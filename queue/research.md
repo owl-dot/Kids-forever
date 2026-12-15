@@ -130,3 +130,7 @@
 ## 2026-12-14
 - Yeni somut bir şey yok. Elenen: dinamik kapaklar (10 Ara, Tubefilter; uzun video bağlamında, Shorts'ta geçerliliği belirtilmemiş), podcast'ten Shorts aracı (bize ilgisiz), GitHub Remotion/three.js skill listeleri (tanıdık). IDEA POOL'a 3 konu eklendi (Ctrl+N ve Ctrl+J Chrome Yardım'dan; space bar imleci Apple Destek'ten).
 - Kanal (14 Ara): 34 video (sayaç), 59 izlenme, 1 abone; anlamlı değişim yok.
+
+## 2026-12-15
+- Yeni somut bir şey yok (aramalar bilinen Remotion/three.js skill listeleri ve YPP eşik/monetizasyon haberleri; 2027 YPP sayfası ve Cartoonbrew 90 gün kuralı başlıkları okunmadı, doğrulanmadı). IDEA POOL yeterli, ekleme yok.
+- Kanal (15 Ara): 35 video (sayaç), 59 izlenme, 1 abone; anlamlı değişim yok. Not: CaYBDuPlrvk (çift yükleme) hâlâ herkese açık.
