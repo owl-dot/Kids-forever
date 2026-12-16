@@ -134,3 +134,7 @@
 ## 2026-12-15
 - Yeni somut bir şey yok (aramalar bilinen Remotion/three.js skill listeleri ve YPP eşik/monetizasyon haberleri; 2027 YPP sayfası ve Cartoonbrew 90 gün kuralı başlıkları okunmadı, doğrulanmadı). IDEA POOL yeterli, ekleme yok.
 - Kanal (15 Ara): 35 video (sayaç), 59 izlenme, 1 abone; anlamlı değişim yok. Not: CaYBDuPlrvk (çift yükleme) hâlâ herkese açık.
+
+## 2026-12-16
+- Yeni somut bir şey yok (8-16 Ara penceresinde okunan AIR/OutlierKit/blog sayfalarında resmi yeni Shorts değişikliği görülmedi; three.js/Remotion/Blender skill'leri tanıdık). IDEA POOL'da 7 konu var, ekleme yok.
+- Kanal (16 Ara): 35 video (sayaç), 63 izlenme (dün 59), 1 abone; anlamlı değişim yok. CaYBDuPlrvk hâlâ herkese açık.
