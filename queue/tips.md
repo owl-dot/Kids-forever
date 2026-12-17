@@ -37,9 +37,9 @@ Channel: International Tips. Format: 15 s tip + 2 s like/subscribe outro (17 s, 
 - Tip33 | 2026-12-14 | Switch to next tab: Ctrl+Tab, back Ctrl+Shift+Tab (Mac Control+Tab) | HIGgzHjMA0M
 - Tip34 | 2026-12-15 | Copy and paste: Ctrl+C, Ctrl+V (Mac Cmd+C, Cmd+V) | _rprfM3Kwj0
 - Tip35 | 2026-12-16 | Open browser downloads: Ctrl+J (Mac Chrome Cmd+Shift+J) | AdnFHSRzLBs
+- Tip36 | 2026-12-17 | Make text bold: Ctrl+B (Mac Cmd+B) | 8CbHjw5OoR0
 
 ## IDEA POOL (move to USED when done)
-- Make text bold: Ctrl+B (Mac Cmd+B)
 - Zoom a page back to 100%: Ctrl+0 (Mac Cmd+0)
 - Take a full-screen screenshot: PrtScn (Mac Cmd+Shift+3)
 - Move cursor word by word: Ctrl+Left/Right (Mac Option+Left/Right)
