@@ -138,3 +138,7 @@
 ## 2026-12-16
 - Yeni somut bir şey yok (8-16 Ara penceresinde okunan AIR/OutlierKit/blog sayfalarında resmi yeni Shorts değişikliği görülmedi; three.js/Remotion/Blender skill'leri tanıdık). IDEA POOL'da 7 konu var, ekleme yok.
 - Kanal (16 Ara): 35 video (sayaç), 63 izlenme (dün 59), 1 abone; anlamlı değişim yok. CaYBDuPlrvk hâlâ herkese açık.
+
+## 2026-12-17
+- Yeni somut bir şey yok (8-17 Ara için okunan SocialBee/AIR sayfalarında gün tarihli yeni Shorts politika/algoritma değişikliği görülmedi; "2 Ara'dan beri Shorts akışı izlenme yok" başlığı yine okunamadı, DOĞRULANMADI). GitHub: doorlessai/explainer-video (kanal stili taklidi, riskli) ve pedrambuilds/youtube-agent-skill yalnız arama açıklamasından görüldü, incelenmedi. IDEA POOL yeterli, ekleme yok.
+- Kanal (17 Ara): 37 video (sayaç), 74 izlenme (dün 63; artışın çoğu Tip35, 12 izlenme), 1 abone; anlamlı değişim yok. CaYBDuPlrvk hâlâ herkese açık.
