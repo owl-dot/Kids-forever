@@ -1,0 +1,20 @@
+{
+ "name": "verify_tip36",
+ "ok": true,
+ "verify": {
+  "privacy": "public",
+  "upload": "processed",
+  "madeForKids": false,
+  "processing": "succeeded",
+  "thumb_keys": [
+   "default",
+   "medium",
+   "high",
+   "standard",
+   "maxres"
+  ],
+  "thumb_default": "https://i.ytimg.com/vi/8CbHjw5OoR0/default.jpg",
+  "thumb_max": "https://i.ytimg.com/vi/8CbHjw5OoR0/maxresdefault.jpg",
+  "title": "Important line getting ignored? Make it bold 👀 #Shorts"
+ }
+}
