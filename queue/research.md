@@ -146,3 +146,7 @@
 ## 2026-12-18
 - Yeni somut bir şey yok (aramalar bilinen freshness/originality/YPP haberleri ve tanıdık Remotion/three.js/Claude video skill listeleri). IDEA POOL'da 9 konu var, ekleme yok.
 - Kanal (18 Ara): 38 video (sayaç), 86 izlenme (dün 74), 1 abone; Tip35 (Ctrl+J) 26 izlenme ile önde; anlamlı değişim yok. CaYBDuPlrvk hâlâ herkese açık.
+
+## 2026-12-19
+- Yeni somut bir şey yok (aramalar bilinen freshness/originality/YPP 2027 haberleri; YPP 1 Şub 2027 eşikleri zaten kayıtlı. doorlessai/explainer-video MIT, Three.js şablonları, kanal stili taklidi riski, incelenmedi). IDEA POOL'da 8 konu var, ekleme yok.
+- Kanal (19 Ara): 39 video (sayaç), 100 izlenme (dün 86), 1 abone; Tip35 31 izlenme; anlamlı değişim yok. CaYBDuPlrvk hâlâ herkese açık.
