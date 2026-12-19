@@ -1,0 +1,19 @@
+{
+ "name": "tip38_en",
+ "video_id": "RWgWE4rAtCk",
+ "verify": {
+  "privacy": "public",
+  "upload": "uploaded",
+  "madeForKids": null,
+  "processing": "processing",
+  "thumb_keys": [
+   "default",
+   "medium",
+   "high"
+  ],
+  "thumb_default": "https://i.ytimg.com/vi/RWgWE4rAtCk/default.jpg",
+  "thumb_max": null,
+  "title": "Need two browser windows at once? Try this 🪟 #Shorts"
+ },
+ "ok": true
+}
