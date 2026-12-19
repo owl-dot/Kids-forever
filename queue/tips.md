@@ -39,12 +39,12 @@ Channel: International Tips. Format: 15 s tip + 2 s like/subscribe outro (17 s, 
 - Tip35 | 2026-12-16 | Open browser downloads: Ctrl+J (Mac Chrome Cmd+Shift+J) | AdnFHSRzLBs
 - Tip36 | 2026-12-17 | Make text bold: Ctrl+B (Mac Cmd+B) | 8CbHjw5OoR0
 - Tip37 | 2026-12-18 | Full-screen screenshot: Win+PrtScn saves file (Mac Cmd+Shift+3) | ST4z_bT4lU0
+- Tip38 | 2026-12-19 | Open a new window: Ctrl+N (Mac Cmd+N) | RWgWE4rAtCk
 
 ## IDEA POOL (move to USED when done)
 - Zoom a page back to 100%: Ctrl+0 (Mac Cmd+0)
 - Move cursor word by word: Ctrl+Left/Right (Mac Option+Left/Right)
 - Open File Explorer: Win+E (Mac equivalent: verify before use)
-- Open a new window: Ctrl+N (Mac Cmd+N)
 - Move the cursor with the space bar: iPhone touch and hold Space, then slide
 - New virtual desktop: Win+Ctrl+D new virtual desktop (Mac Ctrl+Up Mission Control)
 - Zoom the whole screen: Win + Plus opens Magnifier (Mac Option+Cmd+8 after enabling)
