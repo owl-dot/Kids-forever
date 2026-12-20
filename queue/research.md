@@ -150,3 +150,7 @@
 ## 2026-12-19
 - Yeni somut bir şey yok (aramalar bilinen freshness/originality/YPP 2027 haberleri; YPP 1 Şub 2027 eşikleri zaten kayıtlı. doorlessai/explainer-video MIT, Three.js şablonları, kanal stili taklidi riski, incelenmedi). IDEA POOL'da 8 konu var, ekleme yok.
 - Kanal (19 Ara): 39 video (sayaç), 100 izlenme (dün 86), 1 abone; Tip35 31 izlenme; anlamlı değişim yok. CaYBDuPlrvk hâlâ herkese açık.
+
+## 2026-12-20
+- Yeni somut bir şey yok. Elenen: "Shorts son tarihi 15 Ocak 2027" (YPP 1 Şub 2027 eşikleri zaten kayıtlı; 15 Oca ayrıntısı yalnız satıcı blogunda, YouTube'dan DOĞRULANMADI; kanalımız eşiklerin çok altında) https://cut.pro/en/blog/weekly-recap-creators-december-18-2026. Diğer aramalar bilinen hook/freshness blogları ve tanıdık Remotion/three.js skill listeleri. IDEA POOL'da 12 konu var, ekleme yok.
+- Kanal (20 Ara): 40 video (sayaç), 104 izlenme (dün 100), 1 abone; Tip35 35 izlenme; anlamlı değişim yok. CaYBDuPlrvk hâlâ herkese açık.
