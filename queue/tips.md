@@ -41,12 +41,12 @@ Channel: International Tips. Format: 15 s tip + 2 s like/subscribe outro (17 s, 
 - Tip37 | 2026-12-18 | Full-screen screenshot: Win+PrtScn saves file (Mac Cmd+Shift+3) | ST4z_bT4lU0
 - Tip38 | 2026-12-19 | Open a new window: Ctrl+N (Mac Cmd+N) | RWgWE4rAtCk
 - Tip39 | 2026-12-20 | Move cursor word by word: Ctrl+Left/Right (Mac Option+Left/Right) | RcHAlBxfB1M
+- Tip40 | 2026-12-21 | New virtual desktop: Win+Ctrl+D (Mac Ctrl+Up, then +) | ENeI3Q2vpOI
 
 ## IDEA POOL (move to USED when done)
 - Zoom a page back to 100%: Ctrl+0 (Mac Cmd+0)
 - Open File Explorer: Win+E (Mac equivalent: verify before use)
 - Move the cursor with the space bar: iPhone touch and hold Space, then slide
-- New virtual desktop: Win+Ctrl+D new virtual desktop (Mac Ctrl+Up Mission Control)
 - Zoom the whole screen: Win + Plus opens Magnifier (Mac Option+Cmd+8 after enabling)
 - Open Run box: Win+R (Mac Cmd+Space Spotlight)
 - Search files/apps: Win+S (Mac Cmd+Space)
