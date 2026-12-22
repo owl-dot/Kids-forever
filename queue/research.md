@@ -158,3 +158,7 @@
 ## 2026-12-21
 - Yeni somut bir şey yok. Elenen: kanal banner'ında video (15 Ara; yalnız yatay 16:9 kaynak, Shorts kullanılamıyor) https://www.tubefilter.com/2026/12/15/youtube-dynamic-video-channel-banners/ ; AI müzik ödeme değişikliği (4 Ara, ilgisiz); "8 Ara'dan beri Shorts izlenmesi sıfır" topluluk başlığı okunamadı, DOĞRULANMADI. GitHub video skill'leri tanıdık. IDEA POOL yeterli, ekleme yok.
 - Kanal (21 Ara): 41 video (sayaç), 110 izlenme (dün 104), 1 abone; Tip35 38 izlenme; anlamlı değişim yok.
+
+## 2026-12-22
+- Yeni somut bir şey yok (aramalar bilinen freshness/originality haberleri ve tanıdık Remotion/three.js/Claude video skill listeleri). IDEA POOL yeterli, ekleme yok.
+- Kanal (22 Ara): 42 video (sayaç), 112 izlenme (dün 110), 1 abone; Tip35 39 izlenme; anlamlı değişim yok.
