@@ -43,6 +43,7 @@ Channel: International Tips. Format: 15 s tip + 2 s like/subscribe outro (17 s, 
 - Tip39 | 2026-12-20 | Move cursor word by word: Ctrl+Left/Right (Mac Option+Left/Right) | RcHAlBxfB1M
 - Tip40 | 2026-12-21 | New virtual desktop: Win+Ctrl+D (Mac Ctrl+Up, then +) | ENeI3Q2vpOI
 - Tip41 | 2026-12-22 | Jump to start/end of line: Home / End (Mac Cmd+Left/Right) | zScgMFcRZzQ
+- Tip42 | 2026-12-23 | Search files/apps: Win+S (Mac Cmd+Space) | x4h5qRwijjY
 
 ## IDEA POOL (move to USED when done)
 - Zoom a page back to 100%: Ctrl+0 (Mac Cmd+0)
@@ -50,7 +51,6 @@ Channel: International Tips. Format: 15 s tip + 2 s like/subscribe outro (17 s, 
 - Move the cursor with the space bar: iPhone touch and hold Space, then slide
 - Zoom the whole screen: Win + Plus opens Magnifier (Mac Option+Cmd+8 after enabling)
 - Open Run box: Win+R (Mac Cmd+Space Spotlight)
-- Search files/apps: Win+S (Mac Cmd+Space)
 - Select to start/end of line: Shift+Home / Shift+End (Mac Cmd+Shift+Left/Right)
 - Delete word forward: Ctrl+Delete (Mac Option+Fn+Delete)
 - Open Task View search / Start menu: Windows key (Mac Cmd+Space)
