@@ -55,7 +55,7 @@ Channel: International Tips. Format: 15 s tip + 2 s like/subscribe outro (17 s, 
 - Delete word forward: Ctrl+Delete (Mac Option+Fn+Delete)
 - Open Task View search / Start menu: Windows key (Mac Cmd+Space)
 - Duplicate a browser tab: Alt+D then Alt+Enter in address bar (Chrome/Edge)
-- Jump to next word and delete: Ctrl+Shift+Delete opens Clear browsing data (Chrome/Edge; Mac Cmd+Shift+Delete)
+- Clear browsing data: Ctrl+Shift+Delete opens Clear browsing data (Chrome/Edge; Mac Cmd+Shift+Delete)
 - Reopen last closed window: Ctrl+Shift+T also works in Chrome after closing a window (Mac Cmd+Shift+T)
 - Open Emoji picker on iPhone: tap the globe key on the keyboard
 - Take a screenshot on iPhone: press Side button + Volume Up (Face ID models)
