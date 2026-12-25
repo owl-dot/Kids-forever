@@ -45,13 +45,13 @@ Channel: International Tips. Format: 15 s tip + 2 s like/subscribe outro (17 s, 
 - Tip41 | 2026-12-22 | Jump to start/end of line: Home / End (Mac Cmd+Left/Right) | zScgMFcRZzQ
 - Tip42 | 2026-12-23 | Search files/apps: Win+S (Mac Cmd+Space) | x4h5qRwijjY
 - Tip43 | 2026-12-24 | Reset page zoom: Ctrl+0 (Mac Cmd+0) | xh_gA0MBP2Y
+- Tip44 | 2026-12-25 | Select to start/end of line: Shift+Home / Shift+End (Mac Cmd+Shift+Left/Right) | IfszbaFZ5wQ
 
 ## IDEA POOL (move to USED when done)
 - Open File Explorer: Win+E (Mac equivalent: verify before use)
 - Move the cursor with the space bar: iPhone touch and hold Space, then slide
 - Zoom the whole screen: Win + Plus opens Magnifier (Mac Option+Cmd+8 after enabling)
 - Open Run box: Win+R (Mac Cmd+Space Spotlight)
-- Select to start/end of line: Shift+Home / Shift+End (Mac Cmd+Shift+Left/Right)
 - Delete word forward: Ctrl+Delete (Mac Option+Fn+Delete)
 - Open Task View search / Start menu: Windows key (Mac Cmd+Space)
 - Duplicate a browser tab: Alt+D then Alt+Enter in address bar (Chrome/Edge)
