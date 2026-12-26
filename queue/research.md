@@ -174,3 +174,7 @@
 ## 2026-12-25
 - Yeni somut bir şey yok (aramalar bilinen freshness/originality haberleri, vidIQ/DEV hook blogları ve tanıdık Remotion/three.js/Claude video skill listeleri; bu haftaya tarihli yeni Shorts politika/algoritma değişikliği görülmedi). IDEA POOL yeterli, ekleme yok.
 - Kanal (25 Ara): 45 video (sayaç), 148 izlenme (dün 124), 1 abone; Tip35 52 izlenme, Tip43 17; anlamlı değişim yok.
+
+## 2026-12-26
+- Yeni somut bir şey yok (aramalar bilinen freshness/originality/reused-content haberleri ve tanıdık Remotion/three.js/Claude video skill listeleri; bu haftaya tarihli yeni Shorts politika/algoritma değişikliği görülmedi). IDEA POOL yeterli, ekleme yok.
+- Kanal (26 Ara): 46 video (sayaç), 156 izlenme (dün 148), 1 abone; Tip35 ~52+; anlamlı değişim yok.
