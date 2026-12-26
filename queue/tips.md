@@ -46,9 +46,9 @@ Channel: International Tips. Format: 15 s tip + 2 s like/subscribe outro (17 s, 
 - Tip42 | 2026-12-23 | Search files/apps: Win+S (Mac Cmd+Space) | x4h5qRwijjY
 - Tip43 | 2026-12-24 | Reset page zoom: Ctrl+0 (Mac Cmd+0) | xh_gA0MBP2Y
 - Tip44 | 2026-12-25 | Select to start/end of line: Shift+Home / Shift+End (Mac Cmd+Shift+Left/Right) | IfszbaFZ5wQ
+- Tip45 | 2026-12-26 | Open File Explorer: Win+E (Mac: Cmd+N in Finder) | STIytU84-IU
 
 ## IDEA POOL (move to USED when done)
-- Open File Explorer: Win+E (Mac equivalent: verify before use)
 - Move the cursor with the space bar: iPhone touch and hold Space, then slide
 - Zoom the whole screen: Win + Plus opens Magnifier (Mac Option+Cmd+8 after enabling)
 - Open Run box: Win+R (Mac Cmd+Space Spotlight)
