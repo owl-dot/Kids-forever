@@ -47,11 +47,11 @@ Channel: International Tips. Format: 15 s tip + 2 s like/subscribe outro (17 s, 
 - Tip43 | 2026-12-24 | Reset page zoom: Ctrl+0 (Mac Cmd+0) | xh_gA0MBP2Y
 - Tip44 | 2026-12-25 | Select to start/end of line: Shift+Home / Shift+End (Mac Cmd+Shift+Left/Right) | IfszbaFZ5wQ
 - Tip45 | 2026-12-26 | Open File Explorer: Win+E (Mac: Cmd+N in Finder) | STIytU84-IU
+- Tip46 | 2026-12-27 | Open Run box: Win+R (Mac Cmd+Space Spotlight) | cjJVSU1x5cs
 
 ## IDEA POOL (move to USED when done)
 - Move the cursor with the space bar: iPhone touch and hold Space, then slide
 - Zoom the whole screen: Win + Plus opens Magnifier (Mac Option+Cmd+8 after enabling)
-- Open Run box: Win+R (Mac Cmd+Space Spotlight)
 - Delete word forward: Ctrl+Delete (Mac Option+Fn+Delete)
 - Open Task View search / Start menu: Windows key (Mac Cmd+Space)
 - Duplicate a browser tab: Alt+D then Alt+Enter in address bar (Chrome/Edge)
