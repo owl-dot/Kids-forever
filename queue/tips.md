@@ -48,6 +48,7 @@ Channel: International Tips. Format: 15 s tip + 2 s like/subscribe outro (17 s, 
 - Tip44 | 2026-12-25 | Select to start/end of line: Shift+Home / Shift+End (Mac Cmd+Shift+Left/Right) | IfszbaFZ5wQ
 - Tip45 | 2026-12-26 | Open File Explorer: Win+E (Mac: Cmd+N in Finder) | STIytU84-IU
 - Tip46 | 2026-12-27 | Open Run box: Win+R (Mac Cmd+Space Spotlight) | cjJVSU1x5cs
+- Tip47 | 2026-12-28 | Clear browsing data: Ctrl+Shift+Delete (Mac Chrome Cmd+Shift+Delete) | _AeB61s3rq4
 
 ## IDEA POOL (move to USED when done)
 - Move the cursor with the space bar: iPhone touch and hold Space, then slide
@@ -55,7 +56,6 @@ Channel: International Tips. Format: 15 s tip + 2 s like/subscribe outro (17 s, 
 - Delete word forward: Ctrl+Delete (Mac Option+Fn+Delete)
 - Open Task View search / Start menu: Windows key (Mac Cmd+Space)
 - Duplicate a browser tab: Alt+D then Alt+Enter in address bar (Chrome/Edge)
-- Clear browsing data: Ctrl+Shift+Delete opens Clear browsing data (Chrome/Edge; Mac Cmd+Shift+Delete)
 - Reopen last closed window: Ctrl+Shift+T also works in Chrome after closing a window (Mac Cmd+Shift+T)
 - Open Emoji picker on iPhone: tap the globe key on the keyboard
 - Take a screenshot on iPhone: press Side button + Volume Up (Face ID models)
