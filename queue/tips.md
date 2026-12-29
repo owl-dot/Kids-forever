@@ -49,11 +49,11 @@ Channel: International Tips. Format: 15 s tip + 2 s like/subscribe outro (17 s, 
 - Tip45 | 2026-12-26 | Open File Explorer: Win+E (Mac: Cmd+N in Finder) | STIytU84-IU
 - Tip46 | 2026-12-27 | Open Run box: Win+R (Mac Cmd+Space Spotlight) | cjJVSU1x5cs
 - Tip47 | 2026-12-28 | Clear browsing data: Ctrl+Shift+Delete (Mac Chrome Cmd+Shift+Delete) | _AeB61s3rq4
+- Tip48 | 2026-12-29 | Delete next word: Ctrl+Delete (Mac Option+Fn+Delete) | xUJGVZ-Ve-Q
 
 ## IDEA POOL (move to USED when done)
 - Move the cursor with the space bar: iPhone touch and hold Space, then slide
 - Zoom the whole screen: Win + Plus opens Magnifier (Mac Option+Cmd+8 after enabling)
-- Delete word forward: Ctrl+Delete (Mac Option+Fn+Delete)
 - Open Task View search / Start menu: Windows key (Mac Cmd+Space)
 - Duplicate a browser tab: Alt+D then Alt+Enter in address bar (Chrome/Edge)
 - Reopen last closed window: Ctrl+Shift+T also works in Chrome after closing a window (Mac Cmd+Shift+T)
