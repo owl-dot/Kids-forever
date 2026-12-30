@@ -64,4 +64,4 @@ Channel: International Tips. Format: 15 s tip + 2 s like/subscribe outro (17 s, 
 - Flashlight on iPhone: swipe down from top-right and tap the flashlight (Android: swipe down twice)
 - Show hidden files in Windows Explorer: View menu, Show, Hidden items (Mac Finder: Cmd+Shift+.)
 - Take a screenshot of one window on Mac: Cmd+Shift+4, then Space, then click the window
-- Open Emoji and symbols on Mac: Ctrl+Cmd+Space (already used) -> instead: Windows Snipping Tool record screen: Win+Shift+S then video button
+- Record your screen on Windows: Win+Shift+S in Snipping Tool, then the video button (Mac Cmd+Shift+5)
