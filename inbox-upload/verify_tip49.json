@@ -1,0 +1,20 @@
+{
+ "name": "verify_tip49",
+ "ok": true,
+ "verify": {
+  "privacy": "public",
+  "upload": "processed",
+  "madeForKids": false,
+  "processing": "succeeded",
+  "thumb_keys": [
+   "default",
+   "medium",
+   "high",
+   "standard",
+   "maxres"
+  ],
+  "thumb_default": "https://i.ytimg.com/vi/QW-G-28h2EU/default.jpg",
+  "thumb_max": "https://i.ytimg.com/vi/QW-G-28h2EU/maxresdefault.jpg",
+  "title": "Text too small? Zoom your whole screen 🔍 #Shorts"
+ }
+}
