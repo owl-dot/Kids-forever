@@ -50,13 +50,18 @@ Channel: International Tips. Format: 15 s tip + 2 s like/subscribe outro (17 s, 
 - Tip46 | 2026-12-27 | Open Run box: Win+R (Mac Cmd+Space Spotlight) | cjJVSU1x5cs
 - Tip47 | 2026-12-28 | Clear browsing data: Ctrl+Shift+Delete (Mac Chrome Cmd+Shift+Delete) | _AeB61s3rq4
 - Tip48 | 2026-12-29 | Delete next word: Ctrl+Delete (Mac Option+Fn+Delete) | xUJGVZ-Ve-Q
+- Tip49 | 2026-12-30 | Zoom whole screen: Win + Plus opens Magnifier, Win+Esc closes (Mac Option+Cmd+8 after enabling in Accessibility, Zoom) | QW-G-28h2EU
 
 ## IDEA POOL (move to USED when done)
 - Move the cursor with the space bar: iPhone touch and hold Space, then slide
-- Zoom the whole screen: Win + Plus opens Magnifier (Mac Option+Cmd+8 after enabling)
 - Open Task View search / Start menu: Windows key (Mac Cmd+Space)
 - Duplicate a browser tab: Alt+D then Alt+Enter in address bar (Chrome/Edge)
 - Reopen last closed window: Ctrl+Shift+T also works in Chrome after closing a window (Mac Cmd+Shift+T)
 - Open Emoji picker on iPhone: tap the globe key on the keyboard
 - Take a screenshot on iPhone: press Side button + Volume Up (Face ID models)
 - Take a screenshot on Android: press Power + Volume Down
+- Lock phone orientation / quick settings: iPhone swipe down from top-right corner for Control Center
+- Flashlight on iPhone: swipe down from top-right and tap the flashlight (Android: swipe down twice)
+- Show hidden files in Windows Explorer: View menu, Show, Hidden items (Mac Finder: Cmd+Shift+.)
+- Take a screenshot of one window on Mac: Cmd+Shift+4, then Space, then click the window
+- Open Emoji and symbols on Mac: Ctrl+Cmd+Space (already used) -> instead: Windows Snipping Tool record screen: Win+Shift+S then video button
