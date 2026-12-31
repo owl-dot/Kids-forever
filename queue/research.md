@@ -194,3 +194,7 @@
 ## 2026-12-30
 - Yeni somut bir şey yok (aramalar bilinen freshness/originality haberleri ve tanıdık Remotion/three.js/Claude video skill listeleri; yeni resmi Shorts değişikliği görülmedi). IDEA POOL yeterli, ekleme yok.
 - Kanal (30 Ara): 50 video (sayaç), 184 izlenme (dün 180), 1 abone; anlamlı değişim yok.
+
+## 2026-12-31
+- Yeni somut bir şey yok (aramalar bilinen freshness/originality haberleri ve tanıdık Remotion/three.js skill listeleri; yeni resmi Shorts değişikliği görülmedi). IDEA POOL yeterli, ekleme yok.
+- Kanal (31 Ara): 51 video (sayaç), 192 izlenme (dün 184), 1 abone; anlamlı değişim yok.
