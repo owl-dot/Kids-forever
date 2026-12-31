@@ -1,0 +1,19 @@
+{
+ "name": "tip50_en",
+ "video_id": "bS88mvl80Mw",
+ "verify": {
+  "privacy": "public",
+  "upload": "uploaded",
+  "madeForKids": null,
+  "processing": "processing",
+  "thumb_keys": [
+   "default",
+   "medium",
+   "high"
+  ],
+  "thumb_default": "https://i.ytimg.com/vi/bS88mvl80Mw/default.jpg",
+  "thumb_max": null,
+  "title": "Screenshot just ONE window in 1 second 📸 #Shorts"
+ },
+ "ok": true
+}
