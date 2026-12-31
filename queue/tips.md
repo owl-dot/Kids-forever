@@ -51,6 +51,7 @@ Channel: International Tips. Format: 15 s tip + 2 s like/subscribe outro (17 s, 
 - Tip47 | 2026-12-28 | Clear browsing data: Ctrl+Shift+Delete (Mac Chrome Cmd+Shift+Delete) | _AeB61s3rq4
 - Tip48 | 2026-12-29 | Delete next word: Ctrl+Delete (Mac Option+Fn+Delete) | xUJGVZ-Ve-Q
 - Tip49 | 2026-12-30 | Zoom whole screen: Win + Plus opens Magnifier, Win+Esc closes (Mac Option+Cmd+8 after enabling in Accessibility, Zoom) | QW-G-28h2EU
+- Tip50 | 2026-12-31 | Screenshot one window: Alt+PrtScn (Mac Cmd+Shift+4, Space, click) | bS88mvl80Mw
 
 ## IDEA POOL (move to USED when done)
 - Move the cursor with the space bar: iPhone touch and hold Space, then slide
@@ -63,5 +64,4 @@ Channel: International Tips. Format: 15 s tip + 2 s like/subscribe outro (17 s, 
 - Lock phone orientation / quick settings: iPhone swipe down from top-right corner for Control Center
 - Flashlight on iPhone: swipe down from top-right and tap the flashlight (Android: swipe down twice)
 - Show hidden files in Windows Explorer: View menu, Show, Hidden items (Mac Finder: Cmd+Shift+.)
-- Take a screenshot of one window on Mac: Cmd+Shift+4, then Space, then click the window
 - Record your screen on Windows: Win+Shift+S in Snipping Tool, then the video button (Mac Cmd+Shift+5)
