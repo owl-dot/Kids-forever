@@ -52,6 +52,7 @@ Channel: International Tips. Format: 15 s tip + 2 s like/subscribe outro (17 s, 
 - Tip48 | 2026-12-29 | Delete next word: Ctrl+Delete (Mac Option+Fn+Delete) | xUJGVZ-Ve-Q
 - Tip49 | 2026-12-30 | Zoom whole screen: Win + Plus opens Magnifier, Win+Esc closes (Mac Option+Cmd+8 after enabling in Accessibility, Zoom) | QW-G-28h2EU
 - Tip50 | 2026-12-31 | Screenshot one window: Alt+PrtScn (Mac Cmd+Shift+4, Space, click) | bS88mvl80Mw
+- Tip51 | 2027-01-01 | Project to TV/second screen: Win+P (Mac Cmd+F1 mirrors displays) | qIFjGt9fNvo
 
 ## IDEA POOL (move to USED when done)
 - Move the cursor with the space bar: iPhone touch and hold Space, then slide
