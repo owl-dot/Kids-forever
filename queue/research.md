@@ -202,3 +202,7 @@
 ## 2027-01-01
 - Yeni somut bir şey yok (aramalar bilinen freshness/originality/YPP haberleri ve tanıdık Remotion/three.js/Claude video skill listeleri; bu haftaya tarihli yeni resmi Shorts değişikliği görülmedi). IDEA POOL yeterli, ekleme yok.
 - Kanal (1 Oca): 52 video (sayaç), 197 izlenme (dün 192), 1 abone; anlamlı değişim yok.
+
+## 2027-01-02
+- Yeni somut bir şey yok (aramalar bilinen freshness/originality haberleri, vidIQ/DEV hook blogları ve tanıdık Remotion/HyperFrames skill listeleri; yeni resmi Shorts değişikliği görülmedi). IDEA POOL yeterli, ekleme yok.
+- Kanal (2 Oca): 53 video (sayaç), 202 izlenme (dün 197), 1 abone; anlamlı değişim yok.
